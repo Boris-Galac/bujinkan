@@ -1,0 +1,35 @@
+.klub-subpage-section-container {
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+.klub-row-container {
+  display: grid;
+  place-items: center;
+  gap: 32px;
+}
+.klub-marin-box img {
+  margin-bottom: 16px;
+}
+.klub-marin-box p {
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+.klub-marin-box h3 {
+  font-size: 20px;
+  margin-bottom: 40px;
+}
+.klub-row-list {
+  margin-bottom: 24px;
+}
+.klub-row-list span {
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+.h2-heading-o-klubu,
+.h2-heading-sudjelovanje {
+  text-align: center;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  font-size: 40px;
+}

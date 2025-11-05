@@ -1,0 +1,353 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website</title>
+    <meta name="description" content="Lorem ipsum dolor sit amet." />
+    <meta name="robots" content="index, follow" />
+    <meta name="keywords" content="lorem, ipsum, dolor, sit, amet" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="/src/css/style.css" />
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"
+    ></script>
+    <script defer src="/src/js/main.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <a href="index.html" class="header__logo"
+        ><img
+          src="/src/assets/images/header-logo.png"
+          alt="Bujinkan Seishin Dojo Split"
+          title="Bujinkan Seishin Dojo Split"
+          class="header__logo"
+      /></a>
+      <nav class="nav" id="nav" aria-expanded="false">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a href="index.html" class="nav__link">naslovna</a>
+          </li>
+          <li class="nav__item">
+            <a href="klub.html" class="nav__link">Klub</a>
+          </li>
+          <li class="nav__item">
+            <a href="vodstvo.html" class="nav__link">učitelji</a>
+          </li>
+          <li class="nav__item">
+            <a href="gallery.html" class="nav__link">galerija</a>
+          </li>
+          <li class="nav__item">
+            <a href="aktualno.html" class="nav__link">aktualno</a>
+          </li>
+          <li class="nav__item">
+            <a href="contact.html" class="nav__link">kontakt</a>
+          </li>
+        </ul>
+      </nav>
+      <button
+        class="ham-btn"
+        aria-label="ham button"
+        data-active="false"
+        tabindex="0"
+        aria-controls="nav"
+      >
+        <div class="ham-line"></div>
+        <div class="ham-line"></div>
+        <div class="ham-line"></div>
+      </button>
+    </header>
+    <main class="main main-home-page">
+      <!-- 👉 HERO section -->
+      <section class="hero-section">
+        <div class="container">
+          <div class="hero-container">
+            <div class="hero-content-wrapper circle-clip-animation-hero">
+              <img
+                src="/src/assets/images/hero-illustration.png"
+                alt="Bujinkan"
+                class="hero-illustration"
+              />
+              <div class="hero-text-wrapper">
+                <h2 class="hero-headline">
+                  Ratničke vještine koje oblikuju <strong>karakter</strong>
+                </h2>
+                <p class="hero-subheadline">
+                  Treninzi Ninjutsua i Bujinkana u Splitu – više od borilačke
+                  vještine, to je način života.
+                </p>
+                <a href="#" role="button" class="btn hero-cta-btn"
+                  >istraži više
+                  <img
+                    src="/src/assets/icons/cta-arrow-icon.svg"
+                    aria-hidden="true"
+                /></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a href="#about" class="scroll-down-btn"
+          ><img src="/src/assets/icons/scroll-down-icon.svg" alt="scroll down"
+        /></a>
+      </section>
+      <!-- 👉 HERO section -->
+      <section class="about-section" id="about">
+        <div class="container">
+          <div class="about-container">
+            <div class="about-row">
+              <h2
+                class="h2-section-heading h2-section-heading--left t-align-left"
+              >
+                bujinkan seishin dojo split
+              </h2>
+              <div class="about-row-text">
+                <p class="t-align-left text-dark">
+                  Klub je dio Bujinkan Seishin Dojo Croatia iz Zagreba, koji je
+                  dio velike i poznate organizacije Bujinkan koju je osnovao
+                  Soke Hatsumi Masaaki, ujedno i poglavar organizacije.
+                  Otvaranjem ove vještine svijetu omogućio je da se nekada davna
+                  i skrivena učenja drevnih Ninji, koja su se učila i prenosila
+                  u tajnosti, otvore svima. Danas Soke Hatsumi Masaaki slovi za
+                  jednog od najboljih majstora borilačkih vještina.
+                </p>
+              </div>
+            </div>
+            <div class="about-row">
+              <h2
+                class="h2-section-heading h2-section-heading--right t-align-right"
+              >
+                POVIJEST BUJINKANA
+              </h2>
+              <div class="about-row-text">
+                <p class="t-align-right text-dark">
+                  O samoj vještini javnost zna vrlo malo. Prvi puta se spominje
+                  oko 520. godine. Za vrijeme vladavine raznih
+                  Shoguna(vojskovođa) Japan je bio podijeljen na desetke
+                  provincija kojima su vladali vojni zapovjednici te su se često
+                  borili za moć i prevlast. U borbama su ginuli brojni ratnici
+                  Samuraji(Bushiji) kojima je bila čast poginuti u borbi za
+                  svoga gospodara, tako im je nalagao kodeks časti Bushido(Put
+                  ratnika). Za posebne zadatke upotrebljavani su Ninja ratnici
+                  koji nisu bili sputavani Bushido kodeksom poput Samuraja. Za
+                  Ninju je bilo najvažnije obaviti zadatak pod svaku cijenu, što
+                  je bio i njihov kodeks. Negdje između 794. i 1192. godine
+                  Ninjutsu se razvija u vještinu kakvu danas poznajemo.
+                </p>
+                <img
+                  src="/src/assets/images/about-logo-img.png"
+                  alt="Bujinkan"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 👉 HERO section -->
+      <section class="features-section">
+        <div class="container">
+          <div class="features-container">
+            <div class="features-row">
+              <h2
+                class="h2-section-heading h2-section-heading--left t-align-left text-light mb-32"
+              >
+                NAUČI BORILAČKU VJEŠTINU
+              </h2>
+              <p class="text-light t-align-left">
+                Klub je dio Bujinkan Seishin Dojo Croatia iz Zagreba, koji je
+                dio velike i poznate organizacije Bujinkan koju je osnovao Soke
+                Hatsumi Masaaki, ujedno i poglavar organizacije. Otvaranjem ove
+                vještine svijetu omogućio je da se nekada davna i skrivena
+                učenja drevnih Ninji, koja su se učila i prenosila u tajnosti,
+                otvore svima. Danas Soke Hatsumi Masaaki slovi za jednog od
+                najboljih majstora borilačkih vještina.
+              </p>
+            </div>
+            <div class="features-row">
+              <h2
+                class="h2-section-heading h2-section-heading--right t-align-right text-light mb-32"
+              >
+                POBOLJŠAJ ZDRAVLJE
+              </h2>
+              <p class="text-light t-align-right">
+                Klub je dio Bujinkan Seishin Dojo Croatia iz Zagreba, koji je
+                dio velike i poznate organizacije Bujinkan koju je osnovao Soke
+                Hatsumi Masaaki, ujedno i poglavar organizacije. Otvaranjem ove
+                vještine svijetu omogućio je da se nekada davna i skrivena
+                učenja drevnih Ninji, koja su se učila i prenosila u tajnosti,
+                otvore svima. Danas Soke Hatsumi Masaaki slovi za jednog od
+                najboljih majstora borilačkih vještina.
+              </p>
+            </div>
+            <div class="features-row">
+              <h2
+                class="h2-section-heading h2-section-heading--left t-align-left text-light mb-32"
+              >
+                otvori um
+              </h2>
+              <p class="text-light t-align-left">
+                Klub je dio Bujinkan Seishin Dojo Croatia iz Zagreba, koji je
+                dio velike i poznate organizacije Bujinkan koju je osnovao Soke
+                Hatsumi Masaaki, ujedno i poglavar organizacije. Otvaranjem ove
+                vještine svijetu omogućio je da se nekada davna i skrivena
+                učenja drevnih Ninji, koja su se učila i prenosila u tajnosti,
+                otvore svima. Danas Soke Hatsumi Masaaki slovi za jednog od
+                najboljih majstora borilačkih vještina.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 👉 HOME-GALERIJA section -->
+      <section class="home-galerija-section">
+        <div class="container">
+          <div class="home-galerija-section-container">
+            <h2
+              class="h2-section-heading h2-section-heading--left t-align-left mb-48"
+            >
+              GALERIJA SLIKA
+            </h2>
+            <div class="home-galerija-inner-wrapper">
+              <div class="swiper home-gallery">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <img src="/src/assets/images/bujinkan-img (1).png" alt="" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="/src/assets/images/bujinkan-img (2).png" alt="" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="/src/assets/images/bujinkan-img (3).png" alt="" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="/src/assets/images/bujinkan-img (4).png" alt="" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="/src/assets/images/bujinkan-img (5).png" alt="" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="/src/assets/images/bujinkan-img (3).png" alt="" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="/src/assets/images/bujinkan-img (4).png" alt="" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="/src/assets/images/bujinkan-img (5).png" alt="" />
+                  </div>
+                </div>
+                <div class="swiper-pagination"></div>
+              </div>
+            </div>
+            <a
+              href="gallery.html"
+              role="button"
+              class="btn see-more-gallery-btn"
+              >pogledaj više
+              <img src="/src/assets/icons/see-more-icon.svg" aria-hidden="true"
+            /></a>
+          </div>
+        </div>
+      </section>
+      <!-- 👉 CONTACT section -->
+      <div class="contact-section">
+        <div class="contact-section-header t-align-center">
+          <h2>ŽELIŠ TRENIRATI?</h2>
+        </div>
+        <div class="contact-section-body">
+          <div class="container">
+            <div class="contact-section-container t-align-center">
+              <p>
+                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Modi
+                repudiandae vero, dolorem tenetur iure culpa!
+              </p>
+              <span>UTORAK 20:00 - 22:00</span>
+              <span>ČETVRTAK 20:00 - 22:00</span>
+              <span>NEDJELJA 19:00 - 21:00</span>
+              <p>
+                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Modi
+                repudiandae vero, dolorem tenetur iure culpa!
+              </p>
+              <div class="contact-section-chanels">
+                <a href="#"
+                  ><img
+                    src="/src/assets/icons/contact-phone-icon.svg"
+                    alt="phone"
+                /></a>
+                <a href="#"
+                  ><img
+                    src="/src/assets/icons/contact-wp-icon.svg"
+                    alt="whatsapp"
+                /></a>
+                <a href="#"
+                  ><img
+                    src="/src/assets/icons/contact-gmail-icon.svg"
+                    alt="gmail"
+                /></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-container">
+          <a href="index.html" class="footer-logo">
+            <img src="/src/assets/images/footer-logo.png" alt="Bujinkan" />
+          </a>
+          <ul class="footer-list">
+            <li class="footer-item">
+              <a href="#" class="footer-link">naslovna</a>
+            </li>
+            <li class="footer-item">
+              <a href="#" class="footer-link">učitelji</a>
+            </li>
+            <li class="footer-item">
+              <a href="#" class="footer-link">galerija</a>
+            </li>
+            <li class="footer-item">
+              <a href="#" class="footer-link">aktualno</a>
+            </li>
+            <li class="footer-item">
+              <a href="#" class="footer-link">kontakt</a>
+            </li>
+          </ul>
+          <div class="socials">
+            <a href="#"
+              ><img src="/src/assets/icons/hero-fb-icon.svg" alt="facebook"
+            /></a>
+            <a href="#"
+              ><img src="/src/assets/icons/hero-phone-icon.svg" alt="phone"
+            /></a>
+            <a href="#"
+              ><img
+                src="/src/assets/icons/hero-instagram-icon.svg"
+                alt="instagram"
+            /></a>
+            <a href="#"
+              ><img src="/src/assets/icons/hero-gmail-com.svg" alt="gmail"
+            /></a>
+            <a href="#"
+              ><img
+                src="/src/assets/icons/hero-whatsapp-icon.svg"
+                alt="whatsapp"
+            /></a>
+          </div>
+          <div class="footer-contacts">
+            <a href="#" class="footer-social"
+              ><img src="/src/assets/icons/hero-gmail-com.svg" alt="gmail" />
+              bujinkan@gmail.com</a
+            >
+            <a href="#" class="footer-social"
+              ><img src="/src/assets/icons/hero-phone-icon.svg" alt="phone" />
+              +3850911234567</a
+            >
+          </div>
+        </div>
+      </div>
+      <div class="copyright">Copyright © 2025 - Sva prava pridržana.</div>
+    </footer>
+  </body>
+</html>

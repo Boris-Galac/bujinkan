@@ -1,0 +1,57 @@
+.container {
+  width: min(100% - 32px, 1024px);
+  margin-inline: auto;
+}
+.t-align-left {
+  text-align: left;
+}
+.t-align-right {
+  text-align: right;
+}
+.t-align-center {
+  text-align: center;
+}
+section:not(.hero) {
+  padding-block: 100px;
+}
+.text-dark {
+  color: var(--dark);
+}
+.text-light {
+  color: var(--white);
+}
+.subpage-banner {
+  height: 100vh;
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(140deg, black, rgb(55, 31, 31));
+  z-index: 5;
+}
+.subpage-banner::before {
+  content: "";
+  position: absolute;
+  background: url("/src/assets/images/hero-background-img.png") no-repeat center
+    center / cover;
+  inset: 0;
+  opacity: 0.05 !important;
+
+  z-index: -1;
+  opacity: 0.2;
+}
+.subpage-hero-logo {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  top: 50%;
+  left: 50%;
+  width: min(80%, 800px);
+  opacity: 0.3;
+  z-index: -1;
+}
+.subpage-headadline {
+  font-size: clamp(54px, 7vw, 100px);
+}
+.main-subpage {
+  background: rgb(16, 15, 15);
+}

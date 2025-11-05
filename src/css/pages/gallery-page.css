@@ -1,0 +1,20 @@
+.main-gallery-page .gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+.main-gallery-page .gallery img {
+  width: 100%;
+}
+.main-gallery-page p {
+  text-align: center;
+}
+.main-gallery-page .h2-heading {
+  text-transform: uppercase;
+  font-size: clamp(32px, 7vw, 64px);
+  margin-bottom: 48px;
+}
+.gallery-subpage-section-container {
+  display: grid;
+  gap: 64px;
+}

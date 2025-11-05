@@ -1,0 +1,31 @@
+.main-contact-page {
+  position: relative;
+  isolation: isolate;
+}
+.main-contact-page::before {
+  content: "";
+  position: absolute;
+
+  background: url("/src/assets/images/contact-subpage-logo.png") no-repeat
+    bottom center / contain;
+  z-index: -1;
+  inset: 0;
+}
+.contact-inner-container p {
+  text-align: center;
+}
+.contact-inner-container {
+  display: grid;
+  gap: 32px;
+}
+.contact-subpage-bar {
+  margin: auto;
+  display: flex;
+  gap: 32px;
+}
+.contact-subpage-bar a {
+  transition: 0.3s;
+}
+.contact-subpage-bar a:hover {
+  scale: 1.2;
+}
