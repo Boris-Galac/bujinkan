@@ -49,9 +49,12 @@ section:not(.hero) {
   opacity: 0.3;
   z-index: -1;
 }
-.subpage-headadline {
+.subpage-headline {
   font-size: clamp(54px, 7vw, 100px);
 }
 .main-subpage {
   background: rgb(16, 15, 15);
+}
+.gallery-subpage-section .subpage-headline {
+  font-size: clamp(32px, 7vw, 60px);
 }

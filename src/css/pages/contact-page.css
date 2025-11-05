@@ -29,3 +29,9 @@
 .contact-subpage-bar a:hover {
   scale: 1.2;
 }
+.contact-subpage-bar .socials {
+  display: flex;
+  align-items: center;
+  scale: 2.5;
+  gap: 8px;
+}

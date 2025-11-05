@@ -81,6 +81,15 @@ p {
   padding-inline: 32px;
   outline: 1px solid rgba(255, 255, 255, 0.197);
 }
+.features-heading {
+  text-transform: uppercase;
+  margin-inline: auto;
+  font-size: 32px;
+  font-weight: 400;
+}
+.features-titula {
+  font-size: 12px;
+}
 @media (min-width: 1200px) {
   .h2-section-heading {
     position: relative;

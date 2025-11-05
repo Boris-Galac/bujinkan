@@ -165,7 +165,7 @@
     gap: 200px;
   }
 }
-/* 👉 HOEM-GALERIJA section */
+/* 👉 HOME-GALERIJA section */
 .home-galerija-section {
 }
 .home-galerija-section-container {
@@ -197,6 +197,12 @@
 }
 /* 👉 CONTACT section */
 .contact-section {
+}
+.contact-section .socials {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  scale: 1.5;
 }
 .contact-section-body {
   background: linear-gradient(145deg, #351212, #9b3636);
